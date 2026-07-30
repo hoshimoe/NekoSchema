@@ -1,8 +1,9 @@
 ﻿vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
-    REPO moehoshio/NekoSchema
-    REF v1.1.5
-    SHA512 a4383927168a06fc50623e8a0cdb4c1d9dabfa8a6f2ae6408aff5b468cd9a3bdca57262187c231231ad70eb2a6b65d5574a824cc0d4be6a43e62c4ecf342ef0b
+    REPO hoshimoe/NekoSchema
+    REF v1.1.6
+    # TODO(release): replace with the real SHA512 of the v1.1.6 tarball
+    SHA512 0
     HEAD_REF main
 )
 

@@ -1,4 +1,9 @@
 ﻿sources:
   "1.1.5":
-    url: "https://github.com/moehoshio/NekoSchema/archive/refs/tags/v1.1.5.tar.gz"
+    url: "https://github.com/hoshimoe/NekoSchema/archive/refs/tags/v1.1.5.tar.gz"
     sha256: "d8705eee4bfe67a8557aa6209aa87594db0484de6bd20642b0f834935aa4ad48"
+
+  "1.1.6":
+    url: "https://github.com/hoshimoe/NekoSchema/archive/refs/tags/v1.1.6.tar.gz"
+    # TODO(release): replace with the real sha256 of the v1.1.6 tarball
+    sha256: "REPLACE_AFTER_TAGGING"
