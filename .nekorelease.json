@@ -1,6 +1,6 @@
 {
   "packageName": "neko-schema",
-  "repositoryUrl": "https://github.com/moehoshio/NekoSchema",
+  "repositoryUrl": "https://github.com/hoshimoe/NekoSchema",
   "packageManagers": [
     "vcpkg",
     "Conan"

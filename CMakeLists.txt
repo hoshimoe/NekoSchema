@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.14)
-project(NekoSchema VERSION 1.1.5 LANGUAGES CXX)
+project(NekoSchema VERSION 1.1.6 LANGUAGES CXX)
 
 # ================
 # === Config ====

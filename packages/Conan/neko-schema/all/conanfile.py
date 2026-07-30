@@ -11,7 +11,7 @@ required_conan_version = ">=2.1"
 class NekoSchemaConan(ConanFile):
     name = "neko-schema"
     license = "MIT OR Apache-2.0"
-    homepage = "https://github.com/moehoshio/NekoSchema"
+    homepage = "https://github.com/hoshimoe/NekoSchema"
     url = "https://github.com/conan-io/conan-center-index"
     description = "A lightweight C++20 header-only library providing fundamental type definitions and utilities for the Neko ecosystem"
     topics = ("c++20", "header-only", "schema", "types", "auto-srcLoc", "utilities")
