@@ -5,14 +5,12 @@ from conan.tools.build import check_min_cppstd
 import os
 
 
-required_conan_version = ">=2.1"
-
-
 class NekoSchemaConan(ConanFile):
     name = "neko-schema"
     license = "MIT OR Apache-2.0"
+    version = "1.1.6"
     homepage = "https://github.com/hoshimoe/NekoSchema"
-    url = "https://github.com/conan-io/conan-center-index"
+    url = "https://github.com/hoshimoe/NekoSchema"
     description = "A lightweight C++20 header-only library providing fundamental type definitions and utilities for the Neko ecosystem"
     topics = ("c++20", "header-only", "schema", "types", "auto-srcLoc", "utilities")
     settings = "os", "compiler", "build_type", "arch"

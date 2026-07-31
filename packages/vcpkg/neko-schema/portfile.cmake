@@ -2,8 +2,7 @@
     OUT_SOURCE_PATH SOURCE_PATH
     REPO hoshimoe/NekoSchema
     REF v1.1.6
-    # TODO(release): replace with the real SHA512 of the v1.1.6 tarball
-    SHA512 0
+    SHA512 26667e1b0de688c288665c6aa098403311227ddf635b98e9984cecdd67ab43429d620214a9048a3d3d7c8268ac4217463328cc1d03aa8a31a00078b29624c70c
     HEAD_REF main
 )
 
@@ -25,4 +24,3 @@ file(REMOVE_RECURSE "${CURRENT_PACKAGES_DIR}/lib")
 vcpkg_install_copyright(FILE_LIST "${SOURCE_PATH}/LICENSE")
 
 file(INSTALL "${CMAKE_CURRENT_LIST_DIR}/usage" DESTINATION "${CURRENT_PACKAGES_DIR}/share/${PORT}")
-
